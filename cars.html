@@ -1,0 +1,527 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Task</title>
+
+    <style>
+        .sky{
+            width: 100%;
+            height: 100%;
+            background-color: skyblue;
+        }
+
+        .sun{
+            width: 100px;
+            height: 100px;
+
+            border: 3px solid orange;
+            background-color: orange;
+            border-radius: 50%;
+            box-shadow: 0px 0px 50px 5px orange;
+
+            position: relative;
+            top: 60px;
+            left: 1200px;
+        }
+
+        .land{
+            position: relative;
+        }
+
+        .tree1{
+            width: 30px;
+            height: 130px;
+
+            border: 3px solid black;
+            background-color: brown;
+
+            position: absolute;
+            left: 70px;
+            bottom: -423px;
+        }
+
+        .leaf1{
+            width: 70px;
+            height: 70px;
+
+            /* border: 3px solid black; */
+            background-color: lawngreen;
+            border-radius: 100%;
+
+            position: absolute;
+            top: -100px;
+            left: -23px;
+        }
+
+        .leaf2{
+            width: 70px;
+            height: 70px;
+
+            /* border: 3px solid black; */
+            background-color: lawngreen;
+            border-radius: 100%;
+
+            position: absolute;
+            top: -60px;
+            left: -50px;
+        }
+
+        .leaf3{
+            width: 70px;
+            height: 70px;
+
+            /* border: 3px solid black; */
+            background-color: lawngreen;
+            border-radius: 100%;
+
+            position: absolute;
+            top: -60px;
+            left: 10px;
+        }
+
+        .tree2{
+            width: 30px;
+            height: 190px;
+
+            border: 3px solid black;
+            background-color: brown;
+
+            position: absolute;
+            left: 250px;
+            bottom: -423px;
+        }
+
+        .tree3{
+            width: 30px;
+            height: 130px;
+
+            border: 3px solid black;
+            background-color: brown;
+
+            position: absolute;
+            left: 450px;
+            bottom: -423px;
+        }
+
+        .tree4{
+            width: 30px;
+            height: 130px;
+
+            border: 3px solid black;
+            background-color: brown;
+
+            position: absolute;
+            left: 650px;
+            bottom: -423px;
+        }
+
+        .tree5{
+            width: 30px;
+            height: 190px;
+
+            border: 3px solid black;
+            background-color: brown;
+
+            position: absolute;
+            left: 850px;
+            bottom: -423px;
+        }
+
+        .tree6{
+            width: 30px;
+            height: 190px;
+
+            border: 3px solid black;
+            background-color: brown;
+
+            position: absolute;
+            left: 1020px;
+            bottom: -423px;
+        }
+
+        .tree7{
+            width: 30px;
+            height: 130px;
+
+            border: 3px solid black;
+            background-color: brown;
+
+            position: absolute;
+            left: 1220px;
+            bottom: -423px;
+        }
+
+        .tree8{
+            width: 30px;
+            height: 190px;
+
+            border: 3px solid black;
+            background-color: brown;
+
+            position: absolute;
+            left: 1430px;
+            bottom: -423px;
+        }
+
+        .road{
+            width: 100%;
+            height: 150px;
+
+            border: 3px solid black;
+            background-color: black;
+
+            position: absolute;
+            top: 422px;
+        }
+
+        .carTop{
+            width: 100px;
+            height: 50px;
+
+            border: 3px solid black;
+            background-color: red;
+            border-top-left-radius: 20%;
+            border-top-right-radius: 20%;
+
+            position: fixed;
+            right: 500;
+            bottom: 160px;
+        }
+
+        .window{
+            width: 30px;
+            height: 30px;
+
+            border: 3px solid black;
+            background-color: black;
+            border-top-left-radius: 10%;
+            border-top-right-radius: 10%;
+
+            position: relative;
+            top: 12px;
+            left: 12px;
+        }
+
+        .window2{
+            width: 30px;
+            height: 29px;
+
+            border: 3px solid black;
+            background-color: black;
+            border-top-left-radius: 10%;
+            border-top-right-radius: 10%;
+
+            position: relative;
+            top: -22px;
+            left: 52px;
+        }
+
+        .carBottom{
+            width: 140px;
+            height: 50px;
+
+            border: 3px solid black;
+            background-color: red;
+            border-top-left-radius: 10%;
+            border-top-right-radius: 10%;
+
+            position: fixed;
+            right: 485px;
+            bottom: 110px;
+            box-shadow: 30px 5px 15px 0px black;
+        }
+
+        .light{
+            width: 10px;
+            height: 10px;
+
+            border: 3px solid black;
+            background-color: yellow;
+
+            position: relative;
+            top:5px;
+            left: 2px;
+        }
+
+        .carWheel1{
+            width: 30px;
+            height: 30px;
+
+            border: 3px solid white;
+            background-color: black;
+            border-radius: 100%;
+
+            position: absolute;
+            right: 90px;
+            bottom: -20px;
+        }
+
+        .carWheel2{
+            width: 30px;
+            height: 30px;
+
+            border: 3px solid white;
+            background-color: black;
+            border-radius: 100%;
+
+            position: absolute;
+            right: 10px;
+            bottom: -20px;
+        }
+
+        .line{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 20px;
+        }
+
+        .line2{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 120px;
+        }
+
+        .line3{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 220px;
+        }
+
+        .line4{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 320px;
+        }
+
+        .line5{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 420px;
+        }
+
+        .line6{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 520px;
+        }
+
+        .line7{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 620px;
+        }
+
+        .line8{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 720px;
+        }
+
+        .line9{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 820px;
+        }
+
+        .line10{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 920px;
+        }
+
+        .line11{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 1020px;
+        }
+
+        .line12{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 1120px;
+        }
+
+        .line13{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 1220px;
+        }
+
+        .line14{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 1320px;
+        }
+
+        .line15{
+            width: 50px;
+            height: 3px;
+
+            border: 3px solid white;
+            background-color: white;
+
+            position: absolute;
+            top: 70px;
+            left: 1420px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sky" style="background-color: aqua;">
+        <div class="sun"></div>
+        <div class="land">
+            <div class="tree1">
+                <div class="leaf1"></div>
+                <div class="leaf2"></div>
+                <div class="leaf3"></div>
+            </div>
+            <div class="tree2">
+                <div class="leaf1"></div>
+                <div class="leaf2"></div>
+                <div class="leaf3"></div>
+            </div>
+            <div class="tree3">
+                <div class="leaf1"></div>
+                <div class="leaf2"></div>
+                <div class="leaf3"></div>
+            </div>
+            <div class="tree4">
+                <div class="leaf1"></div>
+                <div class="leaf2"></div>
+                <div class="leaf3"></div>
+            </div>
+            <div class="tree5">
+                <div class="leaf1"></div>
+                <div class="leaf2"></div>
+                <div class="leaf3"></div>
+            </div>
+            <div class="tree6">
+                <div class="leaf1"></div>
+                <div class="leaf2"></div>
+                <div class="leaf3"></div>
+            </div>
+            <div class="tree7">
+                <div class="leaf1"></div>
+                <div class="leaf2"></div>
+                <div class="leaf3"></div>
+            </div>
+            <div class="tree8">
+                <div class="leaf1"></div>
+                <div class="leaf2"></div>
+                <div class="leaf3"></div>
+            </div>
+            <div class="road">
+                <div class="carTop">
+                    <div class="window"></div>
+                    <div class="window2"></div>
+                </div>
+                <div class="carBottom">
+                    <div class="light"></div>
+                    <div class="carWheel1"></div>
+                    <div class="carWheel2"></div>
+                </div>
+                <div class="line"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+                <div class="line4"></div>
+                <div class="line5"></div>
+                <div class="line6"></div>
+                <div class="line7"></div>
+                <div class="line8"></div>
+                <div class="line9"></div>
+                <div class="line10"></div>
+                <div class="line11"></div>
+                <div class="line12"></div>
+                <div class="line13"></div>
+                <div class="line14"></div>
+                <div class="line15"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

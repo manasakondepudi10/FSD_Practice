@@ -1,0 +1,51 @@
+.parent{
+    width: 99.5%;
+    height: 620px;
+    border: 2px solid black;
+    display: flex;
+    color: white;
+    font-size: 40px;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.child1{
+    width: 150px;
+    height: 150px;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child2{
+    width: 150px;
+    height: 150px;
+    background-color: indigo;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child3{
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child4{
+    width: 150px;
+    height: 150px;
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child5{
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

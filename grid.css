@@ -1,0 +1,38 @@
+.parent{
+    width: 99.5%;
+    height: 100%;
+    border: 2px solid black;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    grid-template-rows: 1fr 1fr ;
+    grid-template-columns: 1fr 1fr ;
+    color: white;
+    font-size: 50px;
+}
+.parent div{
+    width:150px;
+    height:150px;
+    justify-items: center;
+    align-items: center;
+}
+.child1{
+    background-color: violet;
+    justify-self:end;
+    align-self: end;
+}
+.child2{
+    background-color: lavender;
+    justify-self:start;
+    align-self: end;
+}
+.child3{
+    background-color: rgb(245, 245, 145);
+    justify-self:end;
+    align-self: start;
+}
+.child4{
+    background-color: lavenderblush;
+    justify-self:start;
+    align-self: start;
+}

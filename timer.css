@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    height: 100svh;
+    justify-content: center;
+    align-items: center;
+}
+.clock{
+    width: 250px;
+    height:250px;
+    background-image: linear-gradient(to top left,rgb(157, 157, 250),rgb(255, 225, 235));
+    color: black;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+    text-align: center;
+    font-size: 40px;   
+}
+
+.min{
+    width:50px;
+    height: 50px;
+    background-color: rgb(218, 215, 215);
+    color: black;
+    border-radius: 10px;
+    font-size: 40px;
+    text-align: center;   
+}
+.sec{
+    width:50px;
+    height: 50px;
+    background-color: rgb(216, 212, 212);
+    color: black;
+    border-radius: 10px;
+    font-size: 40px;
+    text-align: center;
+}

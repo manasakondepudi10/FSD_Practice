@@ -1,0 +1,46 @@
+.demo1{
+    width:200px;
+    height: 200px;
+    background-color: lavender;
+    animation-name: ouranimation;
+    animation-duration: 1s;
+    position: relative;
+    animation-timing-function: ease;
+}
+.demo2{
+    width:200px;
+    height: 200px;
+    background-color:lightgoldenrodyellow;
+    animation-name: ouranimation;
+    animation-duration: 1s;
+    position: relative;
+    animation-timing-function: ease-in;
+}
+.demo4:hover {
+    width: 400px;
+    background-color: lightsalmon;
+}
+.demo3{
+    width:200px;
+    height: 200px;
+    background-color: lightcoral;
+    animation-name: ouranimation;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+    position: relative;
+}
+.demo4{
+    width:200px;
+    height: 200px;
+    background-color: lightseagreen;
+    transition: width 1s linear;
+}
+@keyframes ouranimation {
+   0%{
+    left: 0px;
+   }
+   100%{
+    left: 500px;
+   }
+    
+}

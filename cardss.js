@@ -1,0 +1,16 @@
+MyCards[{
+    "Image":"file:///C:/Users/ADMIN/Desktop/FSD/daisy.avif",
+    "Name":Daisy,
+    "Price":500
+},
+{
+    "Image":"file:///C:/Users/ADMIN/Desktop/FSD/tulips.jpg",
+    "Name":Tulips,
+    "Price":600
+},
+{
+    "Image":"file:///C:/Users/ADMIN/Desktop/FSD/lotus.webp",
+    "Name":Tulips,
+    "Price":500
+}
+]

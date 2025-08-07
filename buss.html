@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Know Your Bus</title>
+  <link rel="stylesheet" href="buss.css" />
+</head>
+<body>
+  <header>
+    <h1>Know Your Bus</h1>
+    <p>Campus Bus Information System</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p>Welcome! Find your college bus details here by selecting your stop location. New students can log in with their temporary roll numbers.</p>
+    </section>
+
+    <section class="form-section">
+      <form id="bus-form">
+        <label for="location">Select Your Location:</label>
+        <select id="location" name="location">
+          <option value="">--Choose a Stop--</option>
+          <option value="Rajahmundry">Rajahmundry</option>
+          <option value="Kakinada">Kakinada</option>
+          <option value="Amalapuram">Amalapuram</option>
+          <option value="Vizag">Vizag</option>
+        </select>
+        <button type="submit">Find Bus</button>
+      </form>
+    </section>
+
+    <section class="bus-info" id="bus-info">
+      <!-- Bus information will be shown here -->
+      <h2>Bus Information</h2>
+      <p><strong>Bus No:</strong> 24</p>
+      <p><strong>Arrival Time:</strong> 7:15 AM</p>
+      <p><strong>Parking Ground:</strong> Ground A</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Know Your Bus | College Bus Info System</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+/*.heading{
+    border-top: 2px;
+    border-top-color: blueviolet;
+    border-top-style: dashed;
+
+    border-right: 4px;
+    border-right-color: aquamarine;
+    border-right-style: dotted;
+
+    border-bottom: 6px;
+    border-bottom-color: brown;
+    border-bottom-style: groove;
+
+    border-left: 8px;
+    border-left-color: hotpink;
+    border-left-style: double;*/
+.parent{
+width: 500px;
+height: 500px;
+border: 5px solid #0b86ac;
+border-bottom-left-radius: 50%;
+border-bottom-right-radius: 50%;
+}
+.child{
+width: calc(100% -50%);
+height:  calc(100% -50%);
+border-bottom-left-radius: 50%;
+border-bottom-right-radius: 50%;
+border-top-left-radius: 50%;
+border-top-right-radius: 50%;
+border: 3px solid rgb(52, 3, 109);
+}

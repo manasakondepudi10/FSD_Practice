@@ -1,0 +1,353 @@
+.bgframe{
+    width: 100%;
+    height: 100%;
+    background-color: bisque;
+}
+.road{
+    width: 100%;
+    height: 300px;
+    background-color: black;
+    position: relative;
+    top: 600px;
+}
+.zebracross1{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 20px;
+}
+.zebracross2{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 200px;
+}
+.zebracross3{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 380px;
+}
+.zebracross4{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 560px;
+}
+.zebracross5{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 740px;
+}
+.zebracross6{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 920px;
+}
+.zebracross7{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 1100px;
+}
+.zebracross8{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 1280px;
+}
+.zebracross9{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 1460px;
+}
+.zebracross10{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 1640px;
+}
+.zebracross11{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: 1820px;
+}
+.carbody{
+    width: 320px;
+    height: 100px;
+    background-color: aquamarine;
+    position: relative;
+    left: 1050px;
+    top: 150px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border: 2px solid black;
+}
+.carroof{
+    width:250px;
+    height: 100px;
+    background-color: yellow;
+    position: absolute;
+    top: -100px;
+    left: 40px;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    border: 2px solid black;
+}
+.carwindow1{
+    width: 100px;
+    height: 50px;
+    background-color: aqua;
+    border-top-left-radius: 50px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    border: 2px solid black;
+}
+.carwindow2{
+    width: 60px;
+    height: 50px;
+    background-color: aqua;
+    border-top-left-radius: 30px;
+    position: absolute;
+    top: 20px;
+    left: 150px;
+    border: 2px solid black;
+}
+.carlight{
+    width: 30px;
+    height: 30px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+    left: 5px;
+    border: 2px solid black;
+}
+.cartyres1{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 80px;
+    left: 10px;
+    border: 2px solid violet;
+}
+.cartyre11{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    border: 2px solid violet;
+}
+.cartyre2{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 80px;
+    left: 200px;
+    border: 2px solid violet;
+}
+.cartyre22{
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+}
+.tree1{
+    width: 55px;
+    height: 200px;
+    background-color: brown;
+    position: relative;
+    left: 100px;
+}
+.leaves11{
+    width: 80px;
+    height: 80px;
+    border-radius:  50%; ;
+    background-color: green;
+    position: absolute;
+    top: -40px;
+    left: -45px;
+}
+.leaves12{
+    width: 80px;
+    height: 80px;
+    border-radius:  50%; ;
+    background-color: green;
+    position: absolute;
+    top: -80px;
+    left: -10px;
+}
+.leaves13{
+    width: 80px;
+    height: 80px;
+    border-radius:  50%; ;
+    background-color: green;
+    position: absolute;
+    top: -40px;
+    left: -25px;
+}
+.tree2{
+    width: 55px;
+    height: 200px;
+    background-color: brown;
+    position: relative;
+    top: -200px;
+    left: 100px;
+}
+.leaves21{
+    width: 80px;
+    height: 80px;
+    border-radius:  50%; ;
+    background-color: green;
+    position: absolute;
+    top: -40px;
+    left: -45px;
+}
+.leaves22{
+    width: 80px;
+    height: 80px;
+    border-radius:  50%; ;
+    background-color: green;
+    position: absolute;
+    top: -40px;
+    left: 23px;
+}
+.sun{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: yellow;
+    position: absolute;
+    top: 50px;
+    right: 100px;
+    border: 2px solid blanchedalmond;
+}
+.sky{
+    width: 300px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top:100px;
+    left: 800px;
+}
+.cloud1{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top: 0px;
+    left: 0px;
+}
+.cloud2{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top: -50px;
+    left: 50px;
+}
+.cloud3{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top: -50px;
+    left: 150px;
+}
+.cloud4{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top: 0px;
+    left: 200px;
+}
+.sky1{
+    width: 300px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top:100px;
+    left: 800px;
+}
+.cloud11{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top: 0px;
+    left: 0px;
+}
+.cloud22{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top: -50px;
+    left: 50px;
+}
+.cloud33{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top: -50px;
+    left: 150px;
+}
+.cloud44{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    position: absolute;
+    border-radius: 50%;
+    top: 0px;
+    left: 200px;
+}

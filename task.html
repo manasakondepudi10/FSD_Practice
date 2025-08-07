@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="task.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="slide"></div>
+    <button onclick="fun()" class="top">Top</button>
+    <button onclick="fun()" class="bottom">Bottom</button>
+    <button onclick="fun()" class="left">Left</button>
+    <button onclick="fun()" class="right">Right</button>
+    <script>
+        function fun(){
+            const slide = document.querySelector('.slide');
+            const topButton = document.querySelector('.top');
+            const bottomButton = document.querySelector('.bottom');
+            const leftButton = document.querySelector('.left');
+            const rightButton = document.querySelector('.right');
+
+            if (event.target === topButton) {
+                slide.style.transform = 'translateY(-20px)';
+            } else if (event.target === bottomButton) {
+                slide.style.transform = 'translateY(20px)';
+            } else if (event.target === leftButton) {
+                slide.style.transform = 'translateX(-20px)';
+            } else if (event.target === rightButton) {
+                slide.style.transform = 'translateX(20px)';
+            }
+        }
+    </script>
+</body>
+</html>

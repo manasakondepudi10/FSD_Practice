@@ -1,0 +1,90 @@
+CSS COLORS
+ 
+Websites-->1.colors(visual design)
+                  2.Brand identity
+                  3.Readability
+
+3 ways to define colors in CSS
+
+1.Named colors-->147 colors
+2.rgb/rgba
+         rgb - red, green, blue
+           Syntax: rgb(0,0,0)
+           Individual parameter(0-255)
+           If we give '0' then it will become black
+
+
+       rgba-->a-->alpha=transparency(0.0-1.0)
+No color-->black
+Full brightness-->white
+Every color lies between black and white
+
+3.hex/hexa
+         16 values(0-15)
+          1-1
+         2-2
+         3-3
+        4-4
+        5-5
+        6-6
+        7-7
+       8-8
+       9-9
+       10-a
+       11-b
+       12-c
+       13-d
+       14-e
+       15-f
+
+color
+         
+4.hsl/hsla
+
+h-->hue(0-360 degrees)
+s-->saturation(0-100 percentage)
+l-->light/lightness(0-100 percentage)
+
+
+CSS TEXTS
+
+text color
+    -->text alignment-text-aligns(left,right,center,justify), text-align-last-->used to align last line only(left,right,center,justify), direction(ltr,rtl)
+
+    -->text decoration
+               text-decoration-line(linethrough, underline, overline)
+               text-decoration-color(colorname
+               text-decoration-style-->Which type of line(solid line, dotted line, dashed line, double line)
+               text-decoration-thickness(px)
+               text-decoration(short hand property)
+
+    -->text transformation
+              text-->uppercase
+              text-->lowercase
+              text-->capitalize
+              Syntax: text-trasnform:uppercase
+
+    -->text spacing
+             1.letter spacing
+             2.word spacing
+             3.line spacing
+             4.text-indent
+
+    -->text shadow
+            t(vertical,horizontal,blur)
+
+
+UNITS-->[W,H]-->Borders
+                                                    -----
+Units-->1.Pixels-->1px=1.333 points    |
+             2.Points                                 |
+             3.Inches-->1 inch =96 pixels  |     ----> Absolute relations
+             4.Centimeters                       |
+             5.Millimeters                         |
+                                                   ------
+
+Relative notations-->[rem,em]-->%
+
+[W,H]
+     w-->width
+     h-->height

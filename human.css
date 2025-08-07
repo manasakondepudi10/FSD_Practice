@@ -1,0 +1,427 @@
+.hair{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    border-radius: 100px;
+    background-color: black;
+    position: absolute;
+    left: 750px;
+    top: 30px;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.head{
+    
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    border-radius: 100px;
+    background-color: blanchedalmond;
+    position: absolute;
+    left: 750px;
+    top: 70px;
+    z-index: 1;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.eye1{
+    height: 30px;
+    width: 30px;
+    border: 2px solid black;
+    border-radius: 100px;
+    position: relative;
+    top: 40px;
+    right: 32px;
+}
+.eyeball1{
+    height: 12px;
+    width: 12px;
+    border: 2px solid black;
+    background-color: black;
+    border-radius: 100px;
+    position: relative;
+    top: 17px;
+}
+.eye2{
+    height: 30px;
+    width: 30px;
+    border: 2px solid black;
+    border-radius: 100px;
+    position: relative;
+    top: 7px;
+    left: 35px;
+}
+.eyeball2{
+    height: 12px;
+    width: 12px;
+    border: 2px solid black;
+    background-color: black;
+    border-radius: 100px;
+    position: relative;
+    top: 16px;
+}
+.nose{
+    height: 15px;
+    width: 5px;
+    border: 2px solid black;
+    background-color: black;
+    border-radius: 10px;
+    position: relative;
+    top: 9px;
+    left: 2px;
+}
+.mouth{
+    height: 15px;
+    width: 50px;
+    border: 2px solid black;
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+    position: relative;
+    top: 20px;
+    left: 3px;
+}
+.neck{
+    height: 50px;
+    width: 70px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    top: 200px;
+    left: -23px;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.body{
+    height: 190px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: rgb(175, 132, 168);
+    border-radius: 20px;
+    position: relative;
+    top: 198px;
+    left: -22px;
+    z-index: 1;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.shirtline{
+    height: 188px;
+    width: 0px;
+    border: 2px solid black;
+    position: relative;
+    left: -4px;
+}
+.shirtbuttons{
+    font-size: 38px;
+    position: relative;
+    top: -245px;
+    left: 86px;
+}
+.pocket{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 10px;
+    position: relative;
+    bottom: 460px;
+    left: 60px;
+}
+.belt{
+    height: 40px;
+    width: 195px;
+    border: 2px solid black;
+    background-color: brown;
+    border-radius: 20px;
+    position: relative;
+    top: 170px;
+    left: -23px;
+    
+}
+.beltlines1{
+    height: 40px;
+    width: 0px;
+    border: 1px solid black;
+    position: relative;
+    left: -80px;
+}
+.beltlines2{
+    height: 17px;
+    width: 0px;
+    border: 1px solid black;
+    position: relative;
+    left: -40px;
+    top: -20px;
+}
+.beltlines3{
+    height: 19px;
+    width: 0px;
+    border: 1px solid black;
+    position: relative;
+    left: -2px;
+    top: -40px;
+}
+.beltlines4{
+    height: 18px;
+    width: 0px;
+    border: 1px solid black;
+    position: relative;
+    left: 40px;
+    top: -60px;
+}
+.beltlines5{
+    height: 17px;
+    width: 0px;
+    border: 1px solid black;
+    position: relative;
+    left: 80px;
+    top: -80px;
+}   
+.pant{
+    height: 90px;
+    width: 196px;
+    border: 2px solid black;
+    background-color: rgb(227, 238, 131);
+    border-radius: 0px 0px 10px 10px;
+    position: relative;
+    top: 170px;
+    left: -23px;
+    z-index: 1;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.pantline{
+    height: 89px;
+    width: 0px;
+    border: 2px solid black;
+    position: relative;
+    left: -2px;
+}
+.leg1{
+    height: 170px;
+    width: 35px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    bottom: -157px;
+    left: 23px;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.sock1{
+    height: 0px;
+    width: 35px;
+    border: 1px solid black;
+    position: relative;
+    top: 110px;
+}
+.sock11{
+    height: 55px;
+    width: 36px;
+    border: 1px solid black;
+    background-color: grey;
+    position: relative;
+    top: 112px;
+    left: -1px;
+}
+.leg2{
+    height: 160px;
+    width: 35px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    bottom: 5px;
+    left: -73px;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.sock2{
+    height: 0px;
+    width: 35px;
+    border: 1px solid black;
+    position: relative;
+    top: 100px;
+}
+.sock22{
+    height: 56px;
+    width: 36px;
+    border: 1px solid black;
+    background-color: grey;
+    position: relative;
+    top: 101px;
+    left: -1px;
+}
+.shoe1{
+    height: 40px;
+    width: 70px;
+    border: 2px solid white;
+    position: relative;
+    top: -8px;
+    left: 12px;
+    border-radius: 50px 0px 0px 50px;
+    background-color: black;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.shoe2{
+    height: 40px;
+    width: 70px;
+    border: 2px solid white;
+    position: relative;
+    top: -50px;
+    left: -85px;
+    border-radius: 50px 0px 0px 50px;
+    background-color: black;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.hand1{
+    height: 36px;
+    width: 160px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    bottom: 520px;
+    left: -200px;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.palm1{
+    height: 55px;
+    width: 38px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    bottom: 570px;
+    left: -300px;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.finger1{
+    height: 22px;
+    width: 10px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 652px;
+    left: -288px;
+    border-radius: 50px 50px 0px 0px;
+    background-color: blanchedalmond;
+}
+.finger2{
+    height: 10px;
+    width: 28px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 648px;
+    left: -335px;
+    border-radius: 50px 0px 0px 50px;
+    background-color: blanchedalmond;
+}
+.finger3{
+    height: 10px;
+    width: 40px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 650px;
+    left: -341px;
+    border-radius: 50px 0px 0px 50px;
+    background-color: blanchedalmond;
+}
+.finger4{
+    height: 10px;
+    width: 32px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 652px;
+    left: -337px;
+    border-radius: 50px 0px 0px 50px;
+    background-color: blanchedalmond;
+}
+.finger5{
+    height: 8px;
+    width: 20px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 654px;
+    left: -331px;
+    border-radius: 50px 0px 0px 50px;
+    background-color: blanchedalmond;
+}
+.hand2{
+    height: 36px;
+    width: 160px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    bottom: 690px;
+    left: 159px;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.palm2{
+    height: 55px;
+    width: 38px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    bottom: 740px;
+    left: 259px;
+    box-shadow: 10px 5px 15px 0px black;
+}
+.finger21{
+    height: 22px;
+    width: 10px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 823px;
+    left: 252px;
+    border-radius: 50px 50px 0px 0px;
+    background-color: blanchedalmond;
+    
+
+}
+.finger22{
+    height: 10px;
+    width: 28px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 818px;
+    left: 294px;
+    border-radius: 0px 50px 50px 0px;
+    background-color: blanchedalmond;
+}
+.finger23{
+    height: 10px;
+    width: 40px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 819px;
+    left: 300px;
+    border-radius: 0px 50px 50px 0px;
+    background-color: blanchedalmond;
+}
+.finger24{
+    height: 10px;
+    width: 32px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 821px;
+    left: 296px;
+    border-radius: 0px 50px 50px 0px;
+    background-color: blanchedalmond;
+}
+.finger25{
+    height: 8px;
+    width: 20px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 823px;
+    left: 290px;
+    border-radius: 0px 50px 50px 0px;
+    background-color: blanchedalmond;
+}
+.ear1{
+    height: 30px;
+    width: 20px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    top: -1040px;
+    left: -95px;
+}
+.ear2{
+    height: 30px;
+    width: 20px;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    position: relative;
+    top: -1075px;
+    left: 60px;
+}

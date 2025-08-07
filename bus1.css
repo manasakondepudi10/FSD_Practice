@@ -1,0 +1,125 @@
+body { 
+
+  margin: 0; 
+
+  background-color:#D4AF37 ; /* Golden Yellow */ 
+
+  font-family: Arial, sans-serif; 
+
+  display: flex; 
+
+  justify-content: center; 
+
+  align-items: center; 
+
+  height: 100vh; 
+}
+.login-container { 
+
+  background-color: #003366;
+  padding: 30px 40px; 
+
+  border-radius: 20px; 
+
+  box-shadow: 0 0 15px rgba(0,0,0,0.3); 
+
+  width: 320px; 
+
+  color: white; 
+
+   
+
+} 
+
+ 
+
+.login-container h2 { 
+
+  text-align: center; 
+
+  margin-bottom: 25px; 
+
+  font-weight: normal; 
+
+} 
+
+ 
+
+label { 
+
+  display: block; 
+
+  margin-bottom: 6px; 
+
+  font-size: 14px; 
+
+  font-weight: bold; 
+
+} 
+
+ 
+
+input[type="text"], 
+
+input[type="password"] { 
+
+  width: 100%; 
+
+  padding: 10px 12px; 
+
+  margin-bottom: 20px; 
+
+  border: none; 
+
+  border-radius: 5px; 
+
+  font-size: 15px; 
+
+  box-sizing: border-box; 
+
+} 
+
+ 
+
+input[type="text"], 
+
+input[type="password"] { 
+
+  background-color: #f0f4f8; /* light shade for inputs */ 
+
+  color: #003366; 
+
+} 
+
+ 
+
+input[type="submit"] { 
+
+  width: 100%; 
+
+  padding: 12px; 
+
+  background-color: #f7a800;  
+
+  border: none; 
+
+  border-radius: 5px; 
+
+  font-size: 16px; 
+
+  color: #003366; 
+
+  font-weight: bold; 
+
+  cursor: pointer; 
+
+  transition: background-color 0.3s ease; 
+
+} 
+
+ 
+
+input[type="submit"]:hover { 
+     background-color: #d18f00; 
+
+} 

@@ -1,0 +1,349 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100svh;
+    perspective: 1000px;
+    background-color: black;
+}
+.cube{
+    width:200px;
+    height:200px;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: myanimation 5s infinite linear;
+}
+.cube div{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    opacity: 0.7;
+}
+.left div{
+    width: 66px;
+    height: 66px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+.right div{
+    width: 66px;
+    height: 66px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+.top div{
+    width: 66px;
+    height: 66px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+.bottom div{
+    width: 66px;
+    height: 66px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+.front div{
+    width: 66px;
+    height: 66px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+.back div{
+    width: 66px;
+    height: 66px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+@keyframes myanimation{
+    100%{
+        transform: rotateX(360deg) rotateY(360deg);
+    }
+}
+.left{
+   background-color: white;
+   transform: rotateY(90deg) translateZ(100px);
+}
+.right{
+    background-color:yellow;
+   transform: rotateY(90deg) translateZ(-100px);
+}
+.top{
+    background-color: green;
+   transform: rotateX(90deg) translateZ(100px);
+}
+.bottom{
+    background-color: orange;
+   transform: rotateX(90deg) translateZ(-100px);
+}
+.front{
+    background-color: blue;
+   transform: translateZ(100px);
+}
+.back{
+    background-color:red;
+   transform:translateZ(-100px);
+}
+.face1{
+    position: absolute;
+    top:0px;
+    left:0px;
+}
+.face2{
+    position: absolute ;
+    top:0px;
+    left:66px;
+}
+.face3{
+    position: absolute ;
+    top:0px;
+    left:132px;
+}
+.face4{
+    position: absolute ;
+    top:66px;
+    left: 0px;
+}
+.face5{
+    position: absolute ;
+    top:66px;
+    left:66px;
+}
+.face6{
+    position: absolute ;
+    top:66px;
+    left:132px;
+}
+.face7{
+    position: absolute ;
+    top:132px;
+    left:0px;
+}
+.face8{
+    position: absolute ;
+    top:132px;
+    left:66px;
+}
+.face9{
+    position: absolute ;
+    top:132px;
+    left:132px;
+}
+.face10{
+    position: absolute;
+    top:0px;
+    left:0px;
+}
+.face11{
+    position: absolute ;
+    top:0px;
+    left:66px;
+}
+.face12{
+    position: absolute ;
+    top:0px;
+    left:132px;
+}
+.face13{
+    position: absolute ;
+    top:66px;
+    left:0px
+}
+.face14{
+    position: absolute ;
+    top:66px;
+    left:66px;
+}
+.face15{
+    position: absolute ;
+    top:66px;
+    left:132px;
+}
+.face16{
+    position: absolute ;
+    top:132px;
+    left:0px;
+}
+.face17{
+    position: absolute ;
+    top:132px;
+    left:66px;
+}
+.face18{
+    position: absolute ;
+    top:132px;
+    left:132px;
+}
+.face19{
+    position: absolute;
+    top:0px;
+    left:0px;
+}
+.face20{
+    position: absolute ;
+    top:0px;
+    left:66px;
+}
+.face21{
+    position: absolute ;
+    top:0px;
+    left:132px;
+}
+.face22{
+    position: absolute ;
+    top:66px;
+    left:0px;
+}
+.face23{
+    position: absolute ;
+    top:66px;
+    left:66px;
+}
+.face24{
+    position: absolute ;
+    top:66px;
+    left:132px;
+}
+.face25{
+    position: absolute ;
+    top:132px;
+    left:0px;
+}
+.face26{
+    position: absolute ;
+    top:132px;
+    left:66px;
+}
+.face27{
+    position: absolute ;
+    top:132px;
+    left:132px;
+}
+.face28{
+    position: absolute;
+    top:0px;
+    left:0px;
+}
+.face29{
+    position: absolute ;
+    top:0px;
+    left:66px;
+}
+.face30{
+    position: absolute ;
+    top:0px;
+    left:132px;
+}
+.face31{
+    position: absolute ;
+    top:66px;
+}
+.face32{
+    position: absolute ;
+    top:66px;
+    left:66px;
+}
+.face33{
+    position: absolute ;
+    top:66px;
+    left:132px;
+}
+.face34{
+    position: absolute ;
+    top:132px;
+    left:0px;
+}
+.face35{
+    position: absolute ;
+    top:132px;
+    left:66px;
+}
+.face36{
+    position: absolute ;
+    top:132px;
+    left:132px;
+}
+.face37{
+    position: absolute;
+}
+.face38{
+    position: absolute ;
+    top:0px;
+    left:66px;
+}
+.face39{
+    position: absolute ;
+    top:0px;
+    left:132px;
+}
+.face40{
+    position: absolute ;
+    top:66px;
+}
+.face41{
+    position: absolute ;
+    top:66px;
+    left:66px;
+}
+.face42{
+    position: absolute ;
+    top:66px;
+    left:132px;
+}
+.face43{
+    position: absolute ;
+    top:132px;
+    left:0px;
+}
+.face44{
+    position: absolute ;
+    top:132px;
+    left:66px;
+}
+.face45{
+    position: absolute ;
+    top:132px;
+    left:132px;
+}
+.face46{
+    position: absolute;
+}
+.face47{
+    position: absolute ;
+    top:0px;
+    left:66px;
+}
+.face48{
+    position: absolute ;
+    top:0px;
+    left:132px;
+}
+.face49{
+    position: absolute ;
+    top:66px;
+}
+.face50{
+    position: absolute ;
+    top:66px;
+    left:66px;
+}
+.face51{
+    position: absolute ;
+    top:66px;
+    left:132px;
+}
+.face52{
+    position: absolute ;
+    top:132px;
+    left:0px;
+}
+.face53{
+    position: absolute ;
+    top:132px;
+    left:66px;
+}
+.face54{
+    position: absolute ;
+    top:132px;
+    left:132px;
+}

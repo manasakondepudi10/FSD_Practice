@@ -1,0 +1,101 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0faff; /* Bright pastel blue */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.visiting-card {
+  display: flex;
+  width: 400px;
+  border: 2px solid #64b5f6; /* brighter blue */
+  border-radius: 12px;
+  background-color: #ffffff;
+  padding: 24px;
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.1);
+}
+
+.card-left {
+  flex: 2.5;
+  padding-right: 20px;
+  border-right: 1px solid #bbdefb;
+}
+
+.card-left h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #1565c0; /* brighter navy */
+}
+
+.designation {
+  font-size: 16px;
+  color: #607d8b; /* soft slate gray */
+  margin: 6px 0 16px 0;
+}
+
+.card-left p {
+  margin: 10px 0;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #263238; /* deep charcoal */
+}
+
+.card-left a {
+  color: #1e88e5;
+  text-decoration: none;
+}
+
+.card-left a:hover {
+  text-decoration: underline;
+}
+
+.card-right {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-img {
+  border-radius: 50%;
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border: 3px solid #64b5f6;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.social-icons i {
+  font-size: 20px;
+  color: #263238;
+  transition: color 0.3s;
+}
+
+.social-icons i:hover {
+  color: #00bfa5; /* mint teal */
+}
+
+.custom-icon {
+  width: 22px;
+  height: 22px;
+  vertical-align: middle;
+  transition: transform 0.3s;
+  filter: grayscale(30%);
+}
+
+.custom-icon:hover {
+  transform: scale(1.2);
+  filter: none;
+}

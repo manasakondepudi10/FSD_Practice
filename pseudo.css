@@ -1,0 +1,25 @@
+/*.parent{
+    width: 400px;
+    height: 400px;
+    background-color: violet;
+}
+.parent:hover{
+    border-radius: 50%;
+    background-color: pink;
+}
+ .parent:active{
+    background-color: pink;
+ }
+
+ input:focus{
+    background-color: violet;
+ }
+ button:focus{
+    background-color: rgb(56, 158, 218);
+ }
+.parent :nth-child(3){
+    color: blue;
+ }*/
+ h1:not(.demo){
+    color: blue;
+ }

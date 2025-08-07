@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fun(event){
+            console.log(event);
+        }
+        window.onload = function() {
+            alert('Page loaded');
+            fun();
+        };
+        
+       window.onfocus = function() {
+            console.log('Window focused');
+        };
+        window.onblur = function() {
+            console.log('Window lost focus');
+        };
+        window.onresize = function() {
+            console.log('Window resized');
+        };
+        window.onscroll = function() {
+            console.log('Page scrolled');
+        };
+        
+    </script>
+</body>
+</html>
